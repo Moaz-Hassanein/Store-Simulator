@@ -6,3 +6,8 @@ type Product =
       Price: decimal
       Description: string }
 
+/// The cart is an immutable list of product names.
+/// Duplicates are allowed: ["Mouse"; "Mouse"] means two mice.
+type Cart = string list
+
+
