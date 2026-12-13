@@ -10,4 +10,9 @@ type Product =
 /// Duplicates are allowed: ["Mouse"; "Mouse"] means two mice.
 type Cart = string list
 
+/// Everything that can go wrong when changing the cart.
+type CartError =
+    | UnknownProduct of string
+    | NotInCart of string
+
 
