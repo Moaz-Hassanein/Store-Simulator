@@ -10,7 +10,7 @@
 
   <ItemGroup>
     <Compile Include="Domain.fs" />
-    <Compile Include="Store.fs" />
+    <Compile Include="store.fs" />
     <Compile Include="MainForm.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
