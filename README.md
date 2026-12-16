@@ -56,4 +56,4 @@ dotnet run
 - **Collection functions:** `List.map`, `List.choose`, `List.sumBy`, `List.countBy`, `List.tryFindIndex`, `List.removeAt`.
 
 
-Repository: `<https://github.com/Moaz-Hassanein/Store-Simulator/>`
+Repository: `https://github.com/Moaz-Hassanein/Store-Simulator/`
